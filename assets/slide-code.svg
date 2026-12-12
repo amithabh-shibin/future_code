@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-label="Illustration of a code editor window with a graduation cap">
+  <defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2a6b"/><stop offset="1" stop-color="#14449e"/></linearGradient></defs>
+  <circle cx="260" cy="210" r="190" fill="#2f7bff" opacity=".16"/>
+  <rect x="60" y="70" width="380" height="270" rx="18" fill="url(#a)" stroke="#6ea0ff" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M60 88a18 18 0 0 1 18-18h344a18 18 0 0 1 18 18v22H60z" fill="#071a45"/>
+  <circle cx="86" cy="90" r="6" fill="#ff6b6b"/><circle cx="108" cy="90" r="6" fill="#ffc21a"/><circle cx="130" cy="90" r="6" fill="#3ddc97"/>
+  <g stroke-linecap="round" stroke-width="10">
+    <path d="M92 140h70" stroke="#ffc21a"/><path d="M174 140h110" stroke="#8fb8ff"/>
+    <path d="M112 170h90" stroke="#3ddc97"/><path d="M214 170h60" stroke="#ffffff" stroke-opacity=".8"/><path d="M286 170h80" stroke="#8fb8ff"/>
+    <path d="M112 200h50" stroke="#ff9ec4"/><path d="M174 200h120" stroke="#ffffff" stroke-opacity=".8"/>
+    <path d="M132 230h110" stroke="#8fb8ff"/><path d="M254 230h70" stroke="#ffc21a"/>
+    <path d="M112 260h80" stroke="#3ddc97"/><path d="M204 260h40" stroke="#ffffff" stroke-opacity=".8"/>
+    <path d="M92 290h40" stroke="#ffc21a"/>
+  </g>
+  <g transform="translate(330 20)">
+    <polygon points="75,0 150,34 75,68 0,34" fill="#ffffff"/>
+    <path d="M28 52v34c0 12 20 22 47 22s47-10 47-22V52L75 68z" fill="#dbe7ff"/>
+    <path d="M142 38v44" stroke="#ffc21a" stroke-width="5" stroke-linecap="round"/><circle cx="142" cy="88" r="7" fill="#ffc21a"/>
+  </g>
+  <g transform="translate(34 262)">
+    <rect width="132" height="96" rx="22" fill="#ffc21a"/>
+    <g fill="none" stroke="#071a45" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M44 28 22 48l22 20"/><path d="M88 28l22 20-22 20"/><path d="M73 22 59 74"/></g>
+  </g>
+  <circle cx="460" cy="300" r="14" fill="#ffc21a" opacity=".9"/><circle cx="480" cy="250" r="6" fill="#8fb8ff"/><circle cx="44" cy="150" r="8" fill="#8fb8ff" opacity=".8"/>
+</svg>

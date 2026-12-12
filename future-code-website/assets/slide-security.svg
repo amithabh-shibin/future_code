@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-label="Illustration of a shield with a lock representing cyber security">
+  <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d8bff"/><stop offset="1" stop-color="#0f46b8"/></linearGradient></defs>
+  <circle cx="260" cy="210" r="195" fill="none" stroke="#6ea0ff" stroke-opacity=".3" stroke-width="2" stroke-dasharray="4 10"/>
+  <circle cx="260" cy="210" r="150" fill="#2f7bff" opacity=".16"/>
+  <path d="M260 40 400 90v110c0 86-60 142-140 180C180 342 120 286 120 200V90z" fill="url(#s)" stroke="#bcd3ff" stroke-width="4"/>
+  <path d="M260 66 378 106v94c0 72-50 120-118 154-68-34-118-82-118-154v-94z" fill="#0a2a6e" opacity=".55"/>
+  <rect x="208" y="200" width="104" height="88" rx="14" fill="#ffc21a"/>
+  <path d="M226 200v-24a34 34 0 0 1 68 0v24" fill="none" stroke="#ffc21a" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="260" cy="238" r="12" fill="#071a45"/><rect x="255" y="240" width="10" height="28" rx="5" fill="#071a45"/>
+  <g fill="#8fb8ff"><circle cx="76" cy="120" r="9"/><circle cx="450" cy="150" r="7"/><circle cx="440" cy="330" r="10"/><circle cx="70" cy="320" r="7"/></g>
+  <g stroke="#8fb8ff" stroke-opacity=".6" stroke-width="2"><path d="M76 120 120 140"/><path d="M450 150 400 150"/><path d="M440 330 380 310"/><path d="M70 320 130 300"/></g>
+  <g transform="translate(396 56)"><circle r="22" fill="#3ddc97"/><path d="M-9 0l6 7 12-14" fill="none" stroke="#071a45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

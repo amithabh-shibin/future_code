@@ -1,0 +1,15 @@
+{
+  "name": "future-code-website-tests",
+  "private": true,
+  "description": "Optional test suite. The website itself needs none of this.",
+  "scripts": {
+    "test": "playwright test --trace off",
+    "test:data": "node data.check.js",
+    "lighthouse": "node lighthouse.run.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "1.63.0",
+    "lighthouse": "^12.0.0"
+  }
+}

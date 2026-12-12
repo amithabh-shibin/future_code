@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Future Code logo">
+  <!-- PLACEHOLDER LOGO: graduation cap + code brackets. Replace this file (or change SITE.logo in js/site.js) with your real logo. -->
+  <defs>
+    <linearGradient id="fcg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a45"/><stop offset="1" stop-color="#1f6bff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#fcg)"/>
+  <polygon points="32,7 56,18 32,29 8,18" fill="#ffffff"/>
+  <path d="M18 24.5v8c0 3.6 6.3 6.5 14 6.5s14-2.9 14-6.5v-8L32 31z" fill="#ffffff" opacity=".88"/>
+  <path d="M54 19v11" stroke="#ffc21a" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="54" cy="32" r="2.4" fill="#ffc21a"/>
+  <g fill="none" stroke="#ffc21a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 43l-6.5 7.5L23 58"/>
+    <path d="M41 43l6.5 7.5L41 58"/>
+    <path d="M35.5 42l-7 17"/>
+  </g>
+</svg>
