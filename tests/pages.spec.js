@@ -132,3 +132,12 @@ test('SEO files exist and reference every page', async () => {
     for (const t of ['<title>', 'name="description"', 'og:title', 'og:description', 'og:image', 'rel="icon"', 'rel="canonical"']) expect(h, `${f} has ${t}`).toContain(t);
   }
 });
+
+test('footer social links point to the Facebook and Instagram pages and open safely', async ({ page }) => {
+  await page.goto(url('http', 'index.html'));
+  const links = await page.$$eval('.socials a.soc', a => a.map(x => ({ label: x.getAttribute('aria-label'), href: x.href, target: x.target, rel: x.rel })));
+  expect(links.map(l => l.label)).toEqual(['Facebook', 'Instagram']);
+  expect(links[0].href).toBe('https://www.facebook.com/share/1Mq98HfpwY/');
+  expect(links[1].href).toBe('https://www.instagram.com/futurecode_education?utm_source=qr&dmpr=eXVocnB6MDNlNjVl');
+  links.forEach(l => { expect(l.target).toBe('_blank'); expect(l.rel).toContain('noopener'); });
+});

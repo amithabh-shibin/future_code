@@ -92,7 +92,7 @@ Then set the 404 page in your host (cPanel: *Error Pages*; Netlify: it uses `404
 2. **Testimonials** – 3 sample quotes on the Home page (`index.html`, section "testimonials"). Replace with real feedback or delete the section.
 3. **Statistics** – "500+ learners trained" and "10+ expert trainers" on the Home page are sample numbers (see the comment above `id="stats"`). "16 courses" and "7 licensed activities" are real.
 4. **Trainer profiles** – 3 sample cards on `about.html` ("Trainer Name"). Add real names or delete the section.
-5. **Social media links** – empty in `js/site.js` (`social: {...}`); icons appear greyed out until you add the URLs.
+5. **Social media links** – Facebook and Instagram are set in `js/site.js` (`social: {...}`). LinkedIn and YouTube are hidden until you add a URL there.
 6. **Map** – the Contact page has a map placeholder with an "Open in Google Maps" link; see the comment in `contact.html` to embed a live map.
 7. **Batch timings** – sample times at the top of `js/courses.js`.
 8. **Course details** – fees come from your list; syllabi, durations and outcomes are drafts written for this site, so please review them with your trainers.

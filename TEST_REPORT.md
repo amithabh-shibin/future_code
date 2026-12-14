@@ -6,7 +6,7 @@
 
 | Area | Result |
 |---|---|
-| Automated test suite | **124 / 124 passed** (final run, run again after the last code change) |
+| Automated test suite | **125 / 125 passed** (final run, after the last code change, including the social-link test) |
 | axe-core accessibility (WCAG 2.1 A/AA + best practices) | **0 violations** on all 6 pages at 360 px and 1280 px, plus the open mobile menu, form error state and form success state |
 | Lighthouse (mobile settings, local server) | **Performance 100 · Accessibility 100 · Best Practices 100 · SEO 100** on Home, Courses, Course detail, About and Contact (see note 3) |
 | Console errors / failed requests / 404 assets | **None** on any page, at any width, on both `file://` and http |
@@ -35,6 +35,10 @@
 | Lighthouse: small carousel-dot touch targets (Accessibility 96) | Added spacing between dots |
 | Lighthouse: intermittent "NO_FCP" on some pages (page-load fade started at opacity 0) | Fade now starts at 35 % opacity |
 | A test expectation was wrong (3-letter category id) | Fixed the test, not the data |
+
+## Social links
+
+Facebook and Instagram links were added to the footer and are tested (correct URLs, open in a new tab with `rel="noopener"`, axe still clean). The test checks the link values only; the external pages themselves could not be opened from the build environment, so please click both once to confirm they open the right pages.
 
 ## Known limitations
 

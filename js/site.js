@@ -24,8 +24,13 @@ window.SITE = {
   ],
   mapUrl: "https://www.google.com/maps/search/?api=1&query=Al+Muhairibi+Building+Al+Garhoud+Dubai+UAE",
 
-  // SOCIAL LINKS: paste your full page URLs. Empty = icon is shown greyed out (not clickable).
-  social: { facebook: "", instagram: "", linkedin: "", youtube: "" },
+  // SOCIAL LINKS: paste your full page URLs. Icons with an empty URL are hidden.
+  social: {
+    facebook: "https://www.facebook.com/share/1Mq98HfpwY/",
+    instagram: "https://www.instagram.com/futurecode_education?utm_source=qr&dmpr=eXVocnB6MDNlNjVl",
+    linkedin: "",   // add a URL to show the LinkedIn icon
+    youtube: ""     // add a URL to show the YouTube icon
+  },
 
   // The 7 licensed activities (shown in the footer; the About page has its own cards)
   licensed: [
@@ -169,7 +174,8 @@ window.SITE = {
 
   var footerHost = document.getElementById("site-footer");
   if (footerHost) {
-    var socials = ["facebook", "instagram", "linkedin", "youtube"].map(function (k) {
+    var set = ["facebook", "instagram", "linkedin", "youtube"].filter(function (k) { return SITE.social[k]; });
+    var socials = (set.length ? set : ["facebook", "instagram"]).map(function (k) {
       var label = k.charAt(0).toUpperCase() + k.slice(1);
       var url = SITE.social[k];
       return url
